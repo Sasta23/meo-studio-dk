@@ -79,6 +79,16 @@ export const videos = [
   description: 'Event promo Short-form content produceret til sociale medier',
   aspect: 'tall',
 },
+{
+  id: 'video-010',
+  title: 'Restaurant promo video',
+  category: 'cinematic',
+  thumbnail: 'https://img.youtube.com/vi/C2NVaI54aeY/maxresdefault.jpg',
+  videoUrl: 'https://www.youtube.com/embed/C2NVaI54aeY',
+  duration: '0:22',
+  description: 'Restaurant formidlet igennem storytelling og engagement',
+  aspect: 'tall',
+},
   {
   id: 'video-004',
   title: 'Tilbuds Video til Hafla Burger',
